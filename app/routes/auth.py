@@ -32,7 +32,7 @@ def register_user(data: SignupRequest, db: Session = Depends(get_db)):
         username=data.username,
         agency_name=data.agency_name,
         email=data.email,
-        password=hashed_password,
+        hashed_password=hashed_password,
         role="AGENT"  # default role
     )
 
